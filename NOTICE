@@ -1,0 +1,10 @@
+java-vulncore
+Copyright (c) 2026 WebSec-Nexus / Matteo Valenti
+
+This product includes software developed as part of java-vulncore:
+- Pure ECMAScript Pratt Precedence Java AST Parser (Java 8 - 21+)
+- Inter-procedural Java Taint Propagation Engine (Spring Boot, Jakarta Servlets)
+- Multi-Manifest Maven & Gradle Supply Chain (SCA) Auditor
+- OASIS SARIF v2.1.0 and FIRST CVSS v3.1 mathematical scoring engine
+
+All components are licensed under the MIT License.

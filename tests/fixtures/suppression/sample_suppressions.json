@@ -1,0 +1,54 @@
+{
+  "$schema": "https://raw.githubusercontent.com/WebSec-Nexus/java-vulncore/main/schema/suppressions-schema.json",
+  "version": "1.0.0",
+  "suppressions": [
+    {
+      "id": "SUP-001",
+      "ruleId": "JAVA-SEC-001",
+      "file": "tests/fixtures/vulnerable/01_Log4jJndi.java",
+      "line": 15,
+      "lineHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "rejected",
+      "justification": "Triage review determined this Log4Shell finding is a true positive.",
+      "author": "secops-reviewer",
+      "createdAt": "2026-01-15T10:00:00.000Z",
+      "expiresAt": null
+    },
+    {
+      "id": "SUP-002",
+      "ruleId": "JAVA-SEC-003",
+      "file": "tests/fixtures/vulnerable/03_CommandInjection.java",
+      "line": 13,
+      "lineHash": "6b90fbb57dbe2f17a6ff06b48d490ed55c3f08149091b6ba7e60f92407c2a1d2",
+      "status": "accepted",
+      "justification": "Command invocation parameter validated by upstream firewall policy.",
+      "author": "security-architect",
+      "createdAt": "2026-02-01T08:30:00.000Z",
+      "expiresAt": null
+    },
+    {
+      "id": "SUP-003",
+      "ruleId": "JAVA-SEC-004",
+      "file": "tests/fixtures/monorepo/core-module/src/main/java/com/example/core/OrderService.java",
+      "line": 21,
+      "lineHash": null,
+      "status": "accepted",
+      "justification": "Internal status probe query isolated behind strict authentication.",
+      "author": "lead-dev",
+      "createdAt": "2026-03-01T12:00:00.000Z",
+      "expiresAt": null
+    },
+    {
+      "id": "SUP-004",
+      "ruleId": "JAVA-SEC-007",
+      "file": "tests/fixtures/vulnerable/07_PathTraversalZipSlip.java",
+      "line": 18,
+      "lineHash": "4a53e414c00d47346618776b2c2f0fcf05a8f4c27a5d3f444c114f05256e35eb",
+      "status": "accepted",
+      "justification": "Temporary suppression pending migration to secure path library.",
+      "author": "compliance-officer",
+      "createdAt": "2023-01-01T00:00:00.000Z",
+      "expiresAt": "2023-06-01T00:00:00.000Z"
+    }
+  ]
+}

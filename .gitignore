@@ -1,0 +1,54 @@
+# Dependencies & Runtimes
+node_modules/
+dist/
+target/
+build/
+coverage/
+.nyc_output/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment & Credentials
+.env
+.env.*
+!.env.example
+*.dpapi
+*.svault
+tokens.json
+accounts.json
+keys.txt
+api_tokens.json
+
+# Java Artefacts
+*.class
+*.jar
+*.war
+*.ear
+
+# IDE & OS
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Internal Dev & Automation Guards
+.java-vulncore-cache*
+scripts/autonomous_env.json
+dev_logs/
+prompts/
+.gemini/
+.bkit/
+.sidecar/
+sidecar.json
+.sidecar.json
+TASK_BACKLOG.md
+WORK_LOG.md
+ARCHITECTURE_MAP.md
+AUTONOMOUS_SPEC.md
+*VIBE_CODING*
